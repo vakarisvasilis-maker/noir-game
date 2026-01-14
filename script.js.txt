@@ -1,0 +1,6 @@
+let money = 0;
+
+function earn() {
+  money++;
+  document.getElementById("money").innerText = money;
+}

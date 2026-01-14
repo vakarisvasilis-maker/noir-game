@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="UTF-8">
+  <title>Noirbound Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Noirbound</h1>
+  <p>Pinigai: <span id="money">0</span></p>
+  <button onclick="earn()">Uždirbti</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
